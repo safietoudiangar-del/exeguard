@@ -1,0 +1,21 @@
+# Clés privées et certificats locaux (ne jamais publier)
+cert/
+
+# Fichiers de logs et journaux locaux personnels
+journal_exeguard.csv
+notifications.log
+
+# Rapport personnel et captures locales
+Rapport_ExeGuard.html
+Rapport_ExeGuard.md
+rapport_images/
+
+# Fichiers lourds non nécessaires à l'application déployée
+Dataset_PE.csv
+assets/logo_exeguard.png
+assets/favicon_exeguard.png
+
+# Caches Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

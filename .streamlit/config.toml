@@ -1,0 +1,16 @@
+[server]
+# Limite d'envoi : 200 Mo (adapté à la mémoire disponible sur Streamlit Community Cloud)
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#22d3ee"
+backgroundColor = "#090e18"
+secondaryBackgroundColor = "#111827"
+textColor = "#e6edf7"
